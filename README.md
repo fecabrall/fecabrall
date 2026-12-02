@@ -4,7 +4,7 @@
 
 FIAP student building evidence-driven software, data and AI projects — from multimodal automation and retrieval-augmented workflows to 3D learning experiences and backend architecture case studies.
 
-[LinkedIn](https://www.linkedin.com/in/fecabrall/) · [GitHub projects](https://github.com/fecabrall?tab=repositories)
+[Portfolio](https://fecabrall.pages.dev) · [LinkedIn](https://www.linkedin.com/in/fecabrall/) · [GitHub projects](https://github.com/fecabrall?tab=repositories)
 
 ## Focus
 
