@@ -23,6 +23,7 @@ FIAP student building evidence-driven software, data and AI projects — from mu
 | [ARTEMIS Sentinel](https://github.com/fecabrall/artemis-sentinel) | Data engineering and anomaly detection | Simulated aerospace-telemetry monitoring with public NASA data sources. |
 | [DermAI](https://github.com/fecabrall/dermAI) | Computer vision in Health AI | Educational dermatology-image classification prototype; not a clinical tool. |
 | [DeliveryHub case study](https://github.com/fecabrall/deliveryhub-case-study) | Backend architecture and distributed systems | Public architecture case study for multi-tenant, real-time delivery operations. |
+| [mac-setup](https://github.com/fecabrall/mac-setup) | Local AI and developer workflow tooling | Reproducible macOS setup with local semantic search, safe file-operation gates, and documented automation boundaries. |
 
 ## Technologies
 
